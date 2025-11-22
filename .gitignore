@@ -1,0 +1,10 @@
+wp-admin/
+wp-includes/
+wp-content/cache/
+wp-content/upgrade/
+wp-content/backups/
+wp-content/uploads/
+wp-config.php
+*.log
+node_modules/
+vendor/

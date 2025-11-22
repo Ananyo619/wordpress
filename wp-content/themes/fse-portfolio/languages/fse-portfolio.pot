@@ -1,0 +1,379 @@
+# Copyright (C) 2025 Themes Carts
+# This file is distributed under the GNU General Public License version 2 or later.
+msgid ""
+msgstr ""
+"Project-Id-Version: FSE Portfolio 1.1\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/theme/fse-portfolio\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"POT-Creation-Date: 2025-10-24T12:56:58+00:00\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"X-Generator: WP-CLI 2.11.0\n"
+"X-Domain: fse-portfolio\n"
+
+#. Theme Name of the theme
+#: style.css
+msgid "FSE Portfolio"
+msgstr ""
+
+#. Theme URI of the theme
+#: style.css
+#: functions.php:31
+msgid "https://www.themescarts.com/products/portfolio/"
+msgstr ""
+
+#. Description of the theme
+#: style.css
+msgid "The FSE Portfolio is a multipurpose and minimal design solution crafted for professionals, developers, designers, photographers, artists, illustrators, freelancers, agencies, web developers, graphic designers, and creative professionals who want to showcase their work with elegance and sophistication. Built with clean and secure code, it ensures faster page load time and optimized performance, making it user-friendly and reliable for both beginners and experts. Its responsive and mobile-friendly layout adapts beautifully across all devices, while its retina-ready design delivers stunning visuals with sharp details for a luxurious browsing experience. This modern and elegant theme offers extensive personalization options, allowing users to customize every element with ease. From banners and call-to-action (CTA) buttons to interactive layouts and animated sections, you can create a visually striking website that aligns with your brand identity. With built-in shortcodes, social media integration, and a translation-ready framework, it offers flexibility and global reach. The testimonial section adds credibility, while the dedicated team showcase section highlights your expertise and talent. Agency-friendly and versatile, the FSE Portfolio theme is not limited to creative professionals, it can serve businesses, startups, freelancers, and even corporate websites. Its clean structure, sophisticated typography, and beautiful layouts make it ideal for presenting projects, services, and case studies in a captivating manner. Powered by Bootstrap, it provides stability and smooth performance, while customization options let you refine your site to perfection without coding hassles. Whether you aim for a minimal portfolio or a stunning interactive website, this theme delivers both functionality and aesthetics. It ensures a balance between modern design trends and practical usability. With features like secure and clean coding, faster page loading, and elegant styling, the FSE Portfolio WordPress Theme stands out as a refined choice for anyone looking to build a professional and engaging online presence."
+msgstr ""
+
+#. Author of the theme
+#: style.css
+msgid "Themes Carts"
+msgstr ""
+
+#. Author URI of the theme
+#: style.css
+msgid "https://www.themescarts.com/"
+msgstr ""
+
+#: functions.php:30
+msgid "https://www.themescarts.com/products/cv-portfolio-wordpress-theme/"
+msgstr ""
+
+#: inc/block-patterns.php:18
+msgid "FSE Portfolio Patterns"
+msgstr ""
+
+#: inc/block-patterns.php:19
+msgid "Pages"
+msgstr ""
+
+#: inc/customizer.php:22
+msgid "FSE Portfolio Pro"
+msgstr ""
+
+#: inc/customizer.php:23
+msgid "Buy Pro Theme"
+msgstr ""
+
+#: inc/fse-portfolio-theme-info-page/templates/class-theme-notice.php:93
+msgid "Theme Notice Image"
+msgstr ""
+
+#. translators: %s is the theme name
+#: inc/fse-portfolio-theme-info-page/templates/class-theme-notice.php:109
+msgid "Thank you for installing %s!"
+msgstr ""
+
+#: inc/fse-portfolio-theme-info-page/templates/class-theme-notice.php:121
+#: inc/fse-portfolio-theme-info-page/templates/class-theme-notice.php:126
+msgid "ThemesCarts"
+msgstr ""
+
+#. translators: %1$s: Author Name, %2$s: Link
+#: inc/fse-portfolio-theme-info-page/templates/class-theme-notice.php:125
+msgid "Unlock the full potential of your new store with %1$s! Get started today by visiting %2$s to explore a wide range of ready-to-use patterns and demo templates, designed to enhance your online shopping experience."
+msgstr ""
+
+#: inc/fse-portfolio-theme-info-page/templates/class-theme-notice.php:141
+msgid "Click Here For Theme Info"
+msgstr ""
+
+#: inc/fse-portfolio-theme-info-page/templates/class-theme-notice.php:145
+msgid "Dismiss"
+msgstr ""
+
+#: inc/fse-portfolio-theme-info-page/templates/theme-details.php:25
+msgid "Your Ultimate Block Theme"
+msgstr ""
+
+#: inc/fse-portfolio-theme-info-page/templates/theme-details.php:28
+msgid "Version:-"
+msgstr ""
+
+#: inc/fse-portfolio-theme-info-page/templates/theme-details.php:42
+msgid "View Live Demo"
+msgstr ""
+
+#: inc/fse-portfolio-theme-info-page/templates/theme-details.php:47
+msgid "Free Documentaion"
+msgstr ""
+
+#: inc/fse-portfolio-theme-info-page/templates/theme-details.php:60
+msgid "Hello"
+msgstr ""
+
+#: inc/fse-portfolio-theme-info-page/templates/theme-details.php:61
+msgid "Welcome to"
+msgstr ""
+
+#: inc/fse-portfolio-theme-info-page/templates/theme-details.php:61
+msgid "Free"
+msgstr ""
+
+#: inc/fse-portfolio-theme-info-page/templates/theme-details.php:64
+msgid " ensures your website looks exceptional, offering a smooth and engaging experience. With its stylish design and intuitive layout, it’s crafted to provide seamless navigation, whether you're showcasing destinations, itineraries, or booking options."
+msgstr ""
+
+#: inc/fse-portfolio-theme-info-page/templates/theme-details.php:66
+msgid " theme enhances your site’s appeal with user-friendly functionality."
+msgstr ""
+
+#: inc/patterns/about-us-section.php:6
+msgid "About Section"
+msgstr ""
+
+#: inc/patterns/explore-section.php:6
+msgid "Explore Section"
+msgstr ""
+
+#: inc/patterns/footer-default.php:6
+msgid "Default Footer"
+msgstr ""
+
+#: inc/patterns/header-banner.php:6
+msgid "Header Banner"
+msgstr ""
+
+#: inc/patterns/header-default.php:6
+msgid "Default Header"
+msgstr ""
+
+#: inc/patterns/hidden-404.php:6
+msgid "404 Not Found"
+msgstr ""
+
+#: inc/patterns/inner-banner.php:6
+msgid "Inner Banner"
+msgstr ""
+
+#: inc/patterns/latest-blog.php:6
+msgid "Latest Blogs"
+msgstr ""
+
+#: inc/patterns/post-one-column.php:6
+msgid "Post One Column"
+msgstr ""
+
+#: inc/patterns/post-two-column.php:6
+msgid "Post Two Column"
+msgstr ""
+
+#: inc/patterns/sidebar.php:6
+msgid "Sidebar"
+msgstr ""
+
+#: styles/blue.json
+msgctxt "Style variation name"
+msgid "Blue"
+msgstr ""
+
+#: styles/blue.json
+#: styles/dark-green.json
+#: styles/green.json
+#: styles/pink.json
+#: styles/purple.json
+#: styles/red.json
+#: theme.json
+msgctxt "Color name"
+msgid "Background"
+msgstr ""
+
+#: styles/blue.json
+#: styles/dark-green.json
+#: styles/green.json
+#: styles/pink.json
+#: styles/purple.json
+#: styles/red.json
+#: theme.json
+msgctxt "Color name"
+msgid "Extra Primary"
+msgstr ""
+
+#: styles/blue.json
+#: styles/dark-green.json
+#: styles/green.json
+#: styles/pink.json
+#: styles/purple.json
+#: styles/red.json
+#: theme.json
+msgctxt "Color name"
+msgid "Extra Tertiary"
+msgstr ""
+
+#: styles/blue.json
+#: styles/dark-green.json
+#: styles/green.json
+#: styles/pink.json
+#: styles/purple.json
+#: styles/red.json
+#: theme.json
+msgctxt "Color name"
+msgid "Primary"
+msgstr ""
+
+#: styles/blue.json
+#: styles/dark-green.json
+#: styles/green.json
+#: styles/pink.json
+#: styles/purple.json
+#: styles/red.json
+#: theme.json
+msgctxt "Color name"
+msgid "Foreground"
+msgstr ""
+
+#: styles/blue.json
+#: styles/dark-green.json
+#: styles/green.json
+#: styles/pink.json
+#: styles/purple.json
+#: styles/red.json
+#: theme.json
+msgctxt "Color name"
+msgid "Secondary"
+msgstr ""
+
+#: styles/dark-green.json
+msgctxt "Style variation name"
+msgid "Dark Green"
+msgstr ""
+
+#: styles/green.json
+msgctxt "Style variation name"
+msgid "Green"
+msgstr ""
+
+#: styles/pink.json
+msgctxt "Style variation name"
+msgid "Pink"
+msgstr ""
+
+#: styles/purple.json
+msgctxt "Style variation name"
+msgid "Purple"
+msgstr ""
+
+#: styles/red.json
+msgctxt "Style variation name"
+msgid "Red"
+msgstr ""
+
+#: theme.json
+msgctxt "Template part name"
+msgid "Header"
+msgstr ""
+
+#: theme.json
+msgctxt "Template part name"
+msgid "Footer"
+msgstr ""
+
+#: theme.json
+msgctxt "Custom template name"
+msgid "Front Page"
+msgstr ""
+
+#: theme.json
+msgctxt "Custom template name"
+msgid "Pages (Right Sidebar)"
+msgstr ""
+
+#: theme.json
+msgctxt "Custom template name"
+msgid "Pages (Left Sidebar)"
+msgstr ""
+
+#: theme.json
+msgctxt "Custom template name"
+msgid "Pages (Without Header Image)"
+msgstr ""
+
+#: theme.json
+msgctxt "Custom template name"
+msgid "Blog (Full Width)"
+msgstr ""
+
+#: theme.json
+msgctxt "Custom template name"
+msgid "Blog (Left Sidebar)"
+msgstr ""
+
+#: theme.json
+msgctxt "Custom template name"
+msgid "Blog (Without Header Image)"
+msgstr ""
+
+#: theme.json
+msgctxt "Font family name"
+msgid "inter"
+msgstr ""
+
+#: theme.json
+msgctxt "Font size name"
+msgid "Small"
+msgstr ""
+
+#: theme.json
+msgctxt "Font size name"
+msgid "Medium"
+msgstr ""
+
+#: theme.json
+msgctxt "Font size name"
+msgid "Regular"
+msgstr ""
+
+#: theme.json
+msgctxt "Duotone name"
+msgid "Foreground and background"
+msgstr ""
+
+#: theme.json
+msgctxt "Duotone name"
+msgid "Foreground and secondary"
+msgstr ""
+
+#: theme.json
+msgctxt "Duotone name"
+msgid "Foreground and tertiary"
+msgstr ""
+
+#: theme.json
+msgctxt "Duotone name"
+msgid "Link and background"
+msgstr ""
+
+#: theme.json
+msgctxt "Duotone name"
+msgid "Link and secondary"
+msgstr ""
+
+#: theme.json
+msgctxt "Gradient name"
+msgid "Vertical secondary to tertiary"
+msgstr ""
+
+#: theme.json
+msgctxt "Gradient name"
+msgid "Vertical secondary to background"
+msgstr ""
+
+#: theme.json
+msgctxt "Gradient name"
+msgid "Vertical tertiary to background"
+msgstr ""
+
+#: theme.json
+msgctxt "Gradient name"
+msgid "Diagonal primary to foreground"
+msgstr ""
+
+#: theme.json
+msgctxt "Gradient name"
+msgid "Diagonal secondary to background"
+msgstr ""
